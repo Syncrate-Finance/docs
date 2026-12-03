@@ -2,8 +2,7 @@
 
 SYNC is Syncrate's protocol token. It is distinct from SGLD, the gold-backed asset, and sySGLD, the asset associated with SGLD staking.
 
-This page describes the current tokenomics model and release schedule. \
-<br>
+This page describes the current tokenomics model and release schedule.&#x20;
 
 The SYNC token utilities includes:
 
@@ -30,8 +29,6 @@ SYNC staking for fee reductions is separate from [staking SGLD for sySGLD](../sy
 | **Total**                 | **100%**   | **100,000,000** |
 
 ## Unlocks and vesting
-
-TGE unlock percentages in this table are percentages of each allocation, not percentages of total supply.
 
 | Allocation                | Unlocked at TGE | Cliff and subsequent release                                                                                                            |
 | ------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
